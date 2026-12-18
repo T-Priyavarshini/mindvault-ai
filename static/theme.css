@@ -1,0 +1,33 @@
+:root{--bg:#f6f4fb;--panel:#fff;--panel2:#faf9fd;--line:#e9e5f2;--text:#26223a;--muted:#746e87;--dim:#958ea7;--mint:#d8cdfa;--mint2:#b7a3f4;--purple:#8e72e7;--font:'Segoe UI',Arial,sans-serif;--display:'Segoe UI',Arial,sans-serif}
+body{background:#f6f4fb;color:#26223a}
+.knowledge-header-actions{display:flex;align-items:center;gap:8px}
+@media(max-width:520px){.knowledge-header{align-items:flex-start;gap:16px;flex-direction:column}.knowledge-header-actions{width:100%}}
+.sidebar{background:#fff;border-right-color:#e9e5f2}
+.brand-mark{background:linear-gradient(145deg,#ddd2ff,#a992f0);box-shadow:0 6px 16px #8064d42b}.brand-mark span{background:#392e5e}
+.new-chat{background:#f8f6fd;border-color:#e8e2f5;color:#40365e}.new-chat>span{color:#8a6ad9}.new-chat:hover,.nav-item:hover{background:#f3effb}.new-chat kbd{border-color:#e2dcef;color:#837a99}
+.side-label{color:#948da4}.nav-item{color:#716b82}.nav-item.active{background:#f0ebfb;color:#45366f}.nav-icon{color:#8669d5}.count{color:#918aa0}
+.privacy-card{background:linear-gradient(130deg,#f5f0ff,#fbf9ff);border-color:#e6def6}.privacy-icon,.privacy-card b{color:#6851aa}.privacy-card p{color:#817a91}
+.user-chip{border-top-color:#ece8f2}.user-chip b{color:#3e3851}.user-chip small,.dots{color:#918a9d}.avatar{background:linear-gradient(145deg,#e1d7ff,#ae9bee);color:#493675}
+.topbar{background:#fff;border-bottom-color:#e9e5f2}.breadcrumb{color:#928ba0}.breadcrumb b{color:#443d57}.breadcrumb span{color:#d2ccdc}.model-status{color:#817a90}.status-dot.online{background:#49aa7b}.icon-btn,.help-btn{background:#fff;border-color:#e6e1ed;color:#776d8b}
+.welcome h1,.knowledge-header h1{color:#2c2740}.welcome h1 em,.knowledge-header h1 em{color:#8b6de0}.welcome-copy{color:#7d778d}.eyebrow{color:#79718b}.eyebrow>span{background:#9a7ae7;box-shadow:0 0 8px #9a7ae755}
+.orb-core{background:linear-gradient(145deg,#e6ddff,#ae95f0);color:#59428e;box-shadow:0 0 44px #9676df42}.orb-ring{border-color:#a797ce88}.ring-two{border-color:#beaee177}.orb-dot{background:#a98bef;box-shadow:0 0 10px #a98bef}
+.suggestion{background:#fff;border-color:#e7e2ef;color:#373149;box-shadow:0 5px 16px #3d2c6d0a}.suggestion:hover{border-color:#c5b3f0;background:#fdfcff;box-shadow:0 9px 22px #513a8620}.suggestion>span,.sparkle{color:#8c6cde}.suggestion small{color:#888196}.suggestion i{color:#a19aad}
+.composer{background:#fff;border-color:#e2ddec;box-shadow:0 12px 38px #42336510}.composer:focus-within{border-color:#b29ce9}.composer textarea{color:#352e4c}.composer textarea::placeholder{color:#9a94a5}.composer-footer{color:#8a8496}.send-button{background:#8a6bda;color:#fff}
+.footnote{color:#9a94a3}.footnote span{color:#d1cbd9}.footnote kbd{border-color:#e5e0eb;color:#80798d}.message-avatar{background:#eee9fb;color:#7655c4}.message.user .message-avatar{background:#e9e4f8;color:#735bb0}
+.bubble{background:#fff;border-color:#e9e5ef;color:#453f56;box-shadow:0 4px 14px #3d2c6d08}.message.user .bubble{background:#f0ecfa;border-color:#e1d8f3;color:#43375e}.source-tag{background:#f0ebfb;color:#7256bd}.typing span{background:#9a7ae7}
+.knowledge-header p{color:#7c758e}.primary-button{background:#8667d3;color:#fff}.primary-button:hover{background:#7354c3}.knowledge-toolbar .search-box{background:#fff;border-color:#e6e1ed;color:#827a91}.search-box input{color:#3d3650}.search-box input::placeholder{color:#9a93a4}.knowledge-summary{color:#918b9c}
+.knowledge-card{background:#fff;border-color:#e8e4ef;box-shadow:0 4px 14px #3d2c6d08}.knowledge-card:hover{border-color:#cdbff0}.knowledge-card p{color:#514b60}.category-pill{background:#f0ebfb;color:#7659bd}.card-actions button{color:#888197}.card-actions button:hover{color:#7655c4}.empty-state{color:#878095}
+.modal-backdrop{background:#21163899}.modal-card{background:#fff;border-color:#e7e1f0;box-shadow:0 24px 80px #23183b26}.modal-close{color:#81798f}.modal-card h2{color:#352f49}.modal-card>p{color:#817a90}.modal-card label{color:#5d566b}.modal-card input,.modal-card textarea{background:#fbfaff;border-color:#e5e0ec;color:#3d3650}.modal-card input:focus,.modal-card textarea:focus{border-color:#a58bdf}.modal-card input::placeholder,.modal-card textarea::placeholder{color:#a19aac}.secondary-button{border-color:#e4dfeb;color:#6e667d}
+.toast{background:#f0ebfb;border-color:#d8cbf3;color:#684bad}.model-draft{background:#f7f3ff;border-color:#e8ddfb;color:#635a78}.model-draft>div{color:#755cb5}.model-draft>div span{color:#9288a8}
+
+/* Subtle depth and motion for the welcome emblem and interactive cards. */
+.welcome-orb{perspective:700px;transform-style:preserve-3d;animation:orb-float 5s ease-in-out infinite}
+.orb-core{transform:translateZ(22px) rotate(45deg);box-shadow:0 15px 24px #7356b43d,0 0 44px #9676df42,inset 2px 2px 5px #fff9}
+.orb-ring{transform:translateZ(8px) rotate(-25deg) scaleY(.52)}
+.ring-two{transform:translateZ(-8px) rotate(65deg) scaleY(.5)}
+.orb-dot{transform:translateZ(30px)}
+.suggestion,.knowledge-card{transform:perspective(800px) translateZ(0);transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+.suggestion:hover{transform:perspective(800px) translateY(-5px) rotateX(3deg) rotateY(-2deg);box-shadow:0 13px 24px #513a8620}
+.knowledge-card:hover{transform:perspective(800px) translateY(-3px) rotateX(1deg);box-shadow:0 12px 25px #3d2c6d12}
+@keyframes orb-float{0%,100%{transform:translateY(0) rotateX(0)}50%{transform:translateY(-5px) rotateX(5deg)}}
+@media(prefers-reduced-motion:reduce){.welcome-orb{animation:none}.suggestion,.knowledge-card{transition:none}}

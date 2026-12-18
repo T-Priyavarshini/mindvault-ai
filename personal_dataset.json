@@ -1,0 +1,8 @@
+{
+  "name": "Priya Varshini",
+  "role": "AI Researcher and NLP Engineer",
+  "specialization": "Compact and Efficient Language Models",
+  "professional_summary": "AI Researcher and NLP Engineer focused on compact and efficient language models. Skilled in Python, Natural Language Processing, Machine Learning, and PyTorch, with practical experience building custom language-modeling projects.",
+  "technical_skills": "Programming: Python. AI/ML: Machine Learning, Natural Language Processing (NLP). Deep Learning Framework: PyTorch. Focus Area: Compact and Efficient Language Models.",
+  "projects": "Custom GPT Model: Built a 10-million-parameter language model using raw PyTorch; implemented a custom vocabulary; used mixed-precision training to support efficient model training. Automated Resume Analyzer: Developed an AI-based project to analyze resume content and support resume evaluation."
+}

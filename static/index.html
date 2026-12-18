@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b"><title>MindVault AI</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/theme.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span></span><span></span><span></span></div><div><b>mindvault</b><small>PERSONAL INTELLIGENCE</small></div></div>
+      <button class="new-chat" id="newChat"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
+      <div class="side-label">YOUR SPACE</div>
+      <button class="nav-item active" data-view="chat"><span class="nav-icon">◉</span> Ask MindVault</button>
+      <button class="nav-item" data-view="knowledge"><span class="nav-icon">▧</span> Knowledge base <span id="knowledgeCount" class="count">—</span></button>
+      <div class="sidebar-bottom"><div class="privacy-card"><div class="privacy-icon">✳</div><div><b>Your data stays yours</b><p>Everything is stored locally on this device.</p></div></div><div class="user-chip"><div class="avatar">PV</div><div><b>Priya Varshini</b><small>Personal workspace</small></div><span class="dots">•••</span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <b id="pageName">Ask MindVault</b></div><div class="top-actions"><div class="model-status"><span id="statusDot" class="status-dot"></span><span id="modelStatus">Checking local model…</span></div><button class="icon-btn" id="clearChat" title="Clear conversation">↻</button><button class="help-btn" title="Local, private knowledge assistant">?</button></div></header>
+      <section id="chatView" class="chat-view">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb"><div class="orb-core">✳</div><i class="orb-ring ring-one"></i><i class="orb-ring ring-two"></i><i class="orb-dot"></i></div>
+          <div class="eyebrow"><span></span> YOUR PRIVATE AI COMPANION</div>
+          <h1>Your life, <em>remembered.</em></h1><p class="welcome-copy">Ask anything about your experience, projects, skills, or the things you’ve saved. Your personal knowledge, always within reach.</p>
+          <div class="suggestions"><button class="suggestion" data-prompt="What are my technical skills?"><span>✦</span><div><b>What are my skills?</b><small>Explore your technical toolkit</small></div><i>↗</i></button><button class="suggestion" data-prompt="Tell me about my projects"><span>⌘</span><div><b>Tell me about my projects</b><small>Revisit what you’ve built</small></div><i>↗</i></button><button class="suggestion" data-prompt="Summarize my education and career"><span>◷</span><div><b>My career story</b><small>Education, experience & more</small></div><i>↗</i></button></div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <div class="composer-wrap"><form id="chatForm" class="composer"><textarea id="messageInput" rows="1" placeholder="Ask about your experience, projects, skills…" maxlength="2000"></textarea><div class="composer-footer"><span><span class="sparkle">✳</span> MindVault answers from your saved knowledge</span><button id="sendButton" class="send-button" type="submit" aria-label="Send message">↑</button></div></form><div class="footnote">Private by design <span>·</span> Runs locally on your machine <span>·</span> <kbd>Enter</kbd> to send</div></div>
+      </section>
+      <section id="knowledgeView" class="knowledge-view hidden">
+        <div class="knowledge-header"><div><div class="eyebrow"><span></span> YOUR MEMORY, YOURS TO SHAPE</div><h1>Knowledge <em>base.</em></h1><p>Add, edit, or remove facts. MindVault uses these notes to answer accurately.</p></div><div class="knowledge-header-actions"><button id="importKnowledge" class="secondary-button" type="button">Import JSON</button><input id="knowledgeFile" type="file" accept=".json,application/json" hidden><button id="exportKnowledge" class="secondary-button" type="button">Export JSON</button><button id="addKnowledge" class="primary-button">＋ Add knowledge</button></div></div>
+        <div class="knowledge-toolbar"><div class="search-box"><span>⌕</span><input id="knowledgeSearch" placeholder="Search your knowledge"></div><span id="knowledgeSummary" class="knowledge-summary"></span></div>
+        <div id="knowledgeList" class="knowledge-list"></div>
+      </section>
+    </main>
+  </div>
+  <div id="modal" class="modal hidden"><div class="modal-backdrop"></div><form id="knowledgeForm" class="modal-card"><button type="button" class="modal-close" id="closeModal">×</button><div class="eyebrow"><span></span> ADD TO YOUR MEMORY</div><h2>Save a new detail</h2><p>Keep it clear and specific. You can edit this anytime.</p><label>Category<input id="categoryInput" placeholder="e.g. Skills, Goals, Experience" required maxlength="60"></label><label>Information<textarea id="contentInput" placeholder="What would you like MindVault to remember?" required maxlength="1500" rows="4"></textarea></label><div class="modal-actions"><button type="button" class="secondary-button" id="cancelModal">Cancel</button><button class="primary-button" type="submit">Save to memory <span>↗</span></button></div></form></div>
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body></html>
